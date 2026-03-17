@@ -13,5 +13,13 @@ public class Main {
 
         book3.returnBook();
 
+        Reader Reader1 = new Reader("john", "doe", 00001, 12);
+        Reader Reader2 = new Reader("jane", "doe", 00002, 0);
+
+
+
     }
+
+
+
 }
